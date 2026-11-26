@@ -6,7 +6,7 @@ export const useContactUs = () => {
 
   const handleContactUs = async () => {
     try {
-      await Linking.openURL("mailto:support.mindery@gmail.com");
+      await Linking.openURL("mailto:mindery.help@gmail.com");
     } catch (error) {
       console.error("Unable to open the mail app:", error);
       Alert.alert(
