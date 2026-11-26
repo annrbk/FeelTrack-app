@@ -84,7 +84,8 @@ const ka = {
       closeButtonText: "დახურვა",
     },
     emotionModal: {
-      modalText: "შენ აირჩიე <accent>{{emotion}}</accent>.\nდაადასტურო არჩევანი?",
+      modalText:
+        "შენ აირჩიე <accent>{{emotion}}</accent>.\nდაადასტურო არჩევანი?",
       confirmButtonText: "დადასტურება",
     },
     statsModal: {
@@ -105,6 +106,11 @@ const ka = {
         Focus: "კონცენტრაცია",
       },
       session: "სესია",
+      helpButton: "მედიტაციის ინსტრუქციის გახსნა",
+      helpTitle: "როგორ ვიმედიტიროთ",
+      helpInstructions:
+        "იპოვე მშვიდი ადგილი და კომფორტულად დაჯექი.\nგაასწორე ზურგი და მოადუნე მხრები.\nდახუჭე თვალები და მშვიდად ისუნთქე.\nშეამჩნიე ფიქრები და ნაზად დაუბრუნდი სუნთქვას.\nიმედიტირე იმდენ ხანს, რამდენიც კომფორტულია.\nუკეთესი ჩართულობისთვის გაიკეთე ყურსასმენები.",
+      helpButtonText: "გასაგებია",
     },
     audioPlayer: {
       headerTitle: "ახლა იკვრება",

@@ -1,4 +1,5 @@
-import { Text, View } from "react-native";
+import { Pressable, Text, View } from "react-native";
+import Ionicons from "@expo/vector-icons/Ionicons";
 import { getStyles } from "../styles/SelfCareScreen.styles";
 import ImageCard from "./ImageCard";
 import type { CareSectionItem } from "../types/careSection";
@@ -9,13 +10,27 @@ export default function CareSection({
   data,
   title,
   subtitle,
+  onHelpPress,
 }: CareSectionItem) {
-  const { styles } = useAppStyle(getStyles);
+  const { styles, colors } = useAppStyle(getStyles);
   const { t } = useTranslation();
 
   return (
     <View style={styles.section}>
-      <Text style={styles.title}>{t(title)}</Text>
+      <View style={styles.titleRow}>
+        <Text style={styles.title}>{t(title)}</Text>
+        <Pressable
+          style={({ pressed }) => [
+            styles.helpButton,
+            pressed && styles.helpButtonPressed,
+          ]}
+          accessibilityRole="button"
+          accessibilityLabel={t("careScreen.helpButton")}
+          onPress={onHelpPress}
+        >
+          <Ionicons name="help-outline" size={20} color={colors.textPrimary} />
+        </Pressable>
+      </View>
       <Text style={styles.subtitle}>{t(subtitle)}</Text>
       <View style={styles.grid}>
         {data.map((item) => (

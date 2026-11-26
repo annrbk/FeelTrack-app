@@ -106,6 +106,11 @@ const en = {
         Focus: "Focus",
       },
       session: "sessions",
+      helpButton: "Open meditation instructions",
+      helpTitle: "How to meditate",
+      helpInstructions:
+        "Find a quiet place and sit comfortably.\nKeep your back straight and relax your shoulders.\nClose your eyes and breathe calmly.\nNotice your thoughts and gently return to your breath.\nMeditate for as long as feels comfortable.\nFor a deeper experience, wear headphones.",
+      helpButtonText: "Got it",
     },
     audioPlayer: {
       headerTitle: "Now playing",

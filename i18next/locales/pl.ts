@@ -105,6 +105,11 @@ const pl = {
         Focus: "Skupienie",
       },
       session: "sesji",
+      helpButton: "Otwórz instrukcję medytacji",
+      helpTitle: "Jak medytować",
+      helpInstructions:
+        "Znajdź ciche miejsce i usiądź wygodnie.\nWyprostuj plecy i rozluźnij ramiona.\nZamknij oczy i spokojnie oddychaj.\nZauważaj myśli i łagodnie wracaj do oddechu.\nMedytuj tak długo, jak czujesz się komfortowo.\nDla lepszego skupienia załóż słuchawki.",
+      helpButtonText: "Rozumiem",
     },
     audioPlayer: {
       headerTitle: "Teraz odtwarzane",
